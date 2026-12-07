@@ -1524,3 +1524,29 @@ print the "exploration image" placeholder behind transparent images (a
 per-project deck theme worked around both). Lesson: four creative-director
 rounds in one live meeting is heavy; image-comparison slides need a
 first-class before/after layout.
+
+## 2026-12-07 — Lessons of the 1.2 trial fed back into the skill
+
+The trial's feedback, fixed in `brace:brand` as it came (uncommitted until
+the mission was delivered). The agency's voice: Julie speaks first and in
+her own voice, never a narrator line, English or git jargon; a lexicon
+(`references/lexicon.md`, `brand.lex.*` in the catalogue) puts the trade
+terms in plain words; every question stands on its own (what, why now,
+what each option changes) and never names the form's controls; tenses
+tell the truth; the client space is introduced before it is mentioned.
+Tools: what is installed on the computer is looked up, never asked; the
+client's design skills (interface craft) are offered as a second review
+of what is built in code, never to judge the logo or change the route;
+the tool modes chosen at the first contact bind the art director. Decks:
+a deck shows, a document explains (one idea per slide, the real palette,
+type, logo and favicon, two situations per route at least, a mood board
+is images, larger text on large screens), checked by the creative
+director. Craft: everything checked to the smallest detail before the
+client sees it, a quick sketch shown as a mockup; letter spacing follows
+the size, every spacing comes from a rule, written per level in the
+guidelines. The client space wears the brand once it exists, fits a
+phone, its tabs scroll and react to hover; mood images are shown whole;
+the grey text meets 4.5:1. A save refused by the host gets one sentence
+and a retry; plugin files are never edited during a mission. Token
+readings: about 66 M tokens and 31 dollars over the three measured
+sessions; what is still open is in `BACKLOG.md`.

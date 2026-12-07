@@ -10,6 +10,28 @@ untested by BRACE.
 what is actually plugged in, read from the session's tools, never
 assumed. Nothing ever blocks: the code mode works everywhere.
 
+## What the client has
+
+Three looks, before the account director talks tools, silent and read only:
+
+- **Plugged in**: the connectors in the session's tools (Canva, Figma, a
+  browser...).
+- **Installed**: the apps of the table below present on the computer. On
+  macOS, list `/Applications` and `~/Applications` (`ls`, nothing more);
+  elsewhere, the usual install places. Font tools and vectorisers
+  installed from the command line count too (`command -v inkscape
+  potrace vtracer fontforge`).
+- **Skills**: the design skills the host tool already lists (interface
+  craft, typography, accessibility, motion). They serve the applications
+  made in code (the front page, `brand.css`, the client's pages) as a
+  second review of the craft, briefed with the validated direction: they
+  check how it is built, never change the route. They do not judge a logo
+  or a strategy. Offer them like a tool, never install one.
+
+An app installed but not plugged in still serves: "you do it, we direct",
+or a connector the client can switch on (say so, never do it). Never
+install anything, never open an app to check.
+
 ## By need
 
 | Need | Tools | Claude Code | Antigravity |

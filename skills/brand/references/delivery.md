@@ -15,11 +15,13 @@ identity: its front matter carries `theme:` pointing at the brand's
 client: everything was validated at the refinement.
 
 1. **Your brand at a glance**: purpose, positioning, emotion, tagline,
-   one-liner, and the logo with its palette and type (the brand board's
-   content, as slides).
-2. **In place**: the project's front page before and after, with the
-   tagline and the one-liner where they would sit (`compare` and
-   `context` slides).
+   one-liner, one slide each, big; then the look shown, not told: `logo`,
+   `favicon`, `palette`, `type` (`references/presentation.md`, a deck
+   shows).
+2. **In place**: the brand where it lives, in its real colours, type and
+   logo: the project's front page before and after (`compare`), then a
+   `context` slide for each place that matters to this project (its page,
+   its profile and avatar, a post, a tab), so the client pictures it.
 3. **The transition** (a rebrand): what changes, in what order, who does
    what (the `transition` document is in the client space for the
    detail).

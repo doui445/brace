@@ -192,9 +192,9 @@ La notification macOS envoyée quand une présentation de marque est prête.
 - brand.team.copywriter.role: rédacteur
 - brand.team.creative_director.name: Lou
 - brand.team.creative_director.role: directrice de création
-- brand.team.art_director.name: Sam
+- brand.team.art_director.name: Olivier
 - brand.team.art_director.role: directeur artistique
-- brand.team.designer.name: Hugo
+- brand.team.designer.name: Isabelle
 - brand.team.designer.role: designer
 - brand.lex.contact: prise de contact
 - brand.lex.proposal: proposition
@@ -219,6 +219,17 @@ La notification macOS envoyée quand une présentation de marque est prête.
 - brand.lex.before: aujourd'hui
 - brand.lex.after: demain
 - brand.lex.archive: archive
+- brand.lex.visual_identity: identité visuelle
+- brand.lex.framing: cadrage visuel
+- brand.lex.moodboard: planche d'ambiance
+- brand.lex.creative_routes: pistes créatives
+- brand.lex.refinement: affinage
+- brand.lex.logo: logo
+- brand.lex.palette: palette de couleurs
+- brand.lex.typography: typographie
+- brand.lex.guidelines: charte graphique
+- brand.lex.brand_board: planche de marque
+- brand.lex.brief: brief
 - brand.space.title: Ta marque, {project}
 - brand.space.next: Prochain rendez-vous
 - brand.space.ask: Ce qu'on attend de toi

@@ -53,8 +53,11 @@ your report and work with what you have; never invent it.
 4. **Check against the craft** below and against the client's criteria.
    A route that a client could not tell apart from a competitor's is not
    a route.
-5. **In code mode**, the mood has no image: references, flat colours, type
-   specimens, simple SVG patterns.
+5. **The mood is always images**, at least three per route. Image mode:
+   generate them in the client's tool, into `brand/sources/`. Code mode:
+   ask the designer for simple SVG panels (colour fields, a type
+   specimen, a pattern). Never switch mode on your own: if you cannot use
+   the chosen tool, say so in your report.
 
 # The craft (the rules you work by)
 

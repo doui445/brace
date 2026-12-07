@@ -4,6 +4,32 @@ Read by `SKILL.md` to build any deck (the syntax below), and at the
 strategy meeting (`brand_stage: presentation`). A 1.1 mission follows
 `references/legacy-1.1/presentation.md` for the meeting itself.
 
+## A deck shows, a document explains
+
+The client sits in front of a screen: a deck is there to **show** them
+their brand and let them picture it, not to be read. Whatever is
+explained goes into a read document, in the client space.
+
+- **One idea per slide, said big**: a title, at most two short lines
+  under it. No paragraph, no list of more than three short items.
+- **The real thing, never its description**: colours as a `palette`
+  slide (the swatches), type as a `type` slide, the logo as a `logo` and
+  a `favicon` slide; never a hex code list or a font name in a sentence.
+- **In situation**: the brand where it will live, in its real colours,
+  type and logo (`context` slides: the front page, the profile, a post;
+  `compare` for before and after). From the creative meeting on, every
+  route and then the brand gets at least two of them.
+- **Each kind of content has its visual form**: a text to publish (an
+  announcement, a post) shown where it will appear (`context`, `@phone
+  post`, a release page); a plan or an order of steps as big numbered
+  steps (`reco`); people (personas) as portraits next to the brand; a
+  summary of the brand as one big slide per idea.
+- **`doc` slides only to validate a text** (the platform's pages, the
+  editorial guide's key lines), never to present the look or a summary.
+
+The creative director counts: a deck where text slides outnumber the
+slides that show something goes back to the team.
+
 ## The deck: Markdown, rendered
 
 Never write a deck's HTML: write its Markdown and render it.

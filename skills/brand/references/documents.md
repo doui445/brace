@@ -190,7 +190,8 @@ the refinement and handover decks, the guidelines, the brand board.
 - **Brand guidelines** (horizontal): the foundations in short (a link to
   the platform); the logos and their rules (versions, clear space,
   minimum sizes, what never to do); colour (codes, use, contrast); type
-  (fonts, hierarchy, where to get them, licence); images (style, when the
+  (fonts, hierarchy with the size, line height and letter spacing of
+  each level, where to get them, licence); images (style, when the
   route has one); the voice (a link to the editorial guide); the
   applications; the files and who to ask; who keeps it up to date.
 - **Brand board** (one page): the logos (main, secondary, small mark), the

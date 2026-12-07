@@ -83,6 +83,15 @@ your report and work with what you have; never invent it.
   families evoke: serif classic, sans modern, script human, display
   strong, mono technical. A clear hierarchy; lines of 45 to 75
   characters; line height 1.4 to 1.6 for text, 1.1 to 1.3 for titles.
+  Letter spacing follows the size, never one value for all: tightened on
+  large titles and on a wordmark (they read too loose as they grow),
+  near zero for body text, opened slightly for small text and capitals.
+  Set it per level of the hierarchy, in `em`, and write it in
+  `brand.css` and the guidelines.
+- **Nothing left to chance**: every spacing, size, radius and alignment
+  comes from a rule you can say (a base unit and its multiples, the
+  logo's own proportions for its clear space); one value per role, used
+  everywhere. A value you cannot justify is a mistake.
 - **Fonts**: an OFL licence or a licence that clearly allows commercial
   use, else suggest buying one (a budget question for the client). Host
   them with the brand when the licence allows it, else link them; never

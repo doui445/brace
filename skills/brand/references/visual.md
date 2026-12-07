@@ -63,8 +63,9 @@ English:
 
 1. **Palette and use**: each colour, its codes, its role, the 60 / 30 / 10
    spread, the text pairs and their contrast.
-2. **Type**: the fonts, their roles, the hierarchy, where they come from
-   and their licence.
+2. **Type**: the fonts, their roles, the hierarchy (size, line height
+   and letter spacing per level), where they come from and their
+   licence.
 3. **Logo rules**: the versions and when to use each, clear space,
    minimum sizes, what never to do.
 4. **Images**: the style (photo, illustration, icons), if the route has

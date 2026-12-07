@@ -12,3 +12,6 @@ __pycache__/
 # Brainstorming visual-companion mockups (session-local, not a deliverable).
 /.superpowers/
 /brand/sources/
+
+# Impeccable design-hook config (local, per machine).
+/.impeccable/

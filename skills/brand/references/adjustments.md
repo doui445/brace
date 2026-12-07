@@ -38,7 +38,13 @@ logic, its arc and the brand. Never the client's raw words pasted in.
 
 Whatever changes is checked inside the agency first (the analyst when a
 fact is involved, the creative director's review) before the client sees
-it. Never write a document yourself from scratch.
+it, down to the smallest detail: a client never spots a flaw the agency
+could have seen. Never write a document yourself from scratch.
+
+**A quick sketch in a meeting**, only when the full checks would take
+longer than the meeting can wait: shown as a mockup, in situation, said
+to be a sketch, with what the final version will be and what is still to
+be checked. The checked version follows before any decision is final.
 
 ## Resumed from 1.0
 

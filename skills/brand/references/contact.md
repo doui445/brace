@@ -128,7 +128,9 @@ proposal, the account director says what is particular here: our team
 works on the client's own computer, so with the client's own tools. Then
 she shows what can serve the look, **by need, in the client's words**,
 from `references/tools.md` (only what works in this host tool; what is
-actually plugged in is read from the session's tools, never assumed):
+actually plugged in is read from the session's tools, and what is
+installed on the computer is looked up before she speaks, see
+`references/tools.md`, `## What the client has`; never assumed):
 
 - finding inspiration;
 - imagining visuals (mood images, first logo sketches);
@@ -137,8 +139,10 @@ actually plugged in is read from the session's tools, never assumed):
   bought fonts);
 - none of these: the agency does everything in code (clean, simpler).
 
-Then one open question: what the client has, masters, wants us to drive,
-or plans to get (a subscription they own but have not installed counts).
+She names what she found (connected, and installed but not connected),
+never asks what is installed. Then one open question on what only the
+client knows: what they master, what they want us to drive, what they
+plan to get (a subscription they own but have not installed counts).
 The agency recommends a **mode per need**, and modes mix: we drive your
 tool; you do it and we direct (you master the tool); or in code. Say what
 each costs beyond the agency: more tokens, and credits or a subscription
@@ -167,7 +171,8 @@ sentences:
   what they receive (the documents, one by one, in their client space).
 - **The plan**: the meetings of this mission's phases (`SKILL.md`, the
   mission), each in one line with its rough length and what it asks of the
-  client. The brand's main language is named as such in its line.
+  client. The brand's main language is named as such in its line. The
+  working language is never stated in the document: it is written in it.
 - **The tools** (when the look is in scope): the mode chosen for each
   need, and what it costs on the tool's side.
 - **The adjustment rounds**: one round after each presentation, a second
@@ -200,7 +205,10 @@ choice. Yes:
    `brand_stage: brief`, so that the agency comes back on its own if the
    client leaves now.
 2. Render the client space (`render.py space "<root>"`): it makes the
-   shortcut at the project's root.
+   shortcut at the project's root. Then she presents it in speech before
+   ever naming it again: what it is for, where the shortcut is, and she
+   opens it. A returning client gets the reminder in one sentence; never
+   "your client space shows..." to someone who has not seen it.
 3. Tools to plug in, if any: say how, now (above).
 4. Ask whether we start the workshop right away or set an appointment
    (the only two meetings that may follow each other at once). The

@@ -198,9 +198,9 @@ The macOS notification sent when a brand presentation is ready.
 - brand.team.copywriter.role: copywriter
 - brand.team.creative_director.name: Lou
 - brand.team.creative_director.role: creative director
-- brand.team.art_director.name: Sam
+- brand.team.art_director.name: Olivier
 - brand.team.art_director.role: art director
-- brand.team.designer.name: Hugo
+- brand.team.designer.name: Isabelle
 - brand.team.designer.role: designer
 - brand.lex.contact: first contact
 - brand.lex.proposal: proposal
@@ -225,6 +225,17 @@ The macOS notification sent when a brand presentation is ready.
 - brand.lex.before: today
 - brand.lex.after: tomorrow
 - brand.lex.archive: archive
+- brand.lex.visual_identity: visual identity
+- brand.lex.framing: visual framing
+- brand.lex.moodboard: mood board
+- brand.lex.creative_routes: creative routes
+- brand.lex.refinement: refinement
+- brand.lex.logo: logo
+- brand.lex.palette: colour palette
+- brand.lex.typography: typography
+- brand.lex.guidelines: brand guidelines
+- brand.lex.brand_board: brand board
+- brand.lex.brief: brief
 - brand.space.title: Your brand, {project}
 - brand.space.next: Next meeting
 - brand.space.ask: What we need from you

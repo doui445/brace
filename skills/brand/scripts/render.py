@@ -454,7 +454,7 @@ def _image_src(src, base, out):
 
 def _slide(s, n, total, footer, t=None, base=None, out=None):
     i = lambda k: inline(s.get(k), "b")  # noqa: E731
-    out = _meta(s)
+    out_path, out = out, _meta(s)
     if s.kind == "cover":
         routes = [r.strip() for r in s.get("routes").split(" | ") if r.strip()]
         on = s.get("on", "1")
@@ -544,7 +544,7 @@ def _slide(s, n, total, footer, t=None, base=None, out=None):
             else:
                 tiles += ('    <figure class="explore">'
                           f'<span class="ph">{placeholder}</span>'
-                          f'<img src="{esc(_image_src(b.get("src"), base, out))}" alt="{placeholder}" onerror="this.hidden=true">'
+                          f'<img src="{esc(_image_src(b.get("src"), base, out_path))}" alt="{placeholder}" onerror="this.hidden=true">'
                           f'<figcaption>{inline(b.get("caption"), "b")}</figcaption></figure>\n')
         out += ('  <div class="head">\n'
                 f'    <h2>{_lines(s.get("title"))}</h2>\n    <p>{i("intro")}</p>\n  </div>\n'
@@ -1065,7 +1065,9 @@ def render_space(root):
         f'<html lang="{data["lang"]}">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
         f"<title>{esc(title)}</title>\n"
-        '<link rel="stylesheet" href="doc.css">\n</head>\n<body>\n<main class="page">\n'
+        '<link rel="stylesheet" href="doc.css">\n'
+        f'{_theme_link("../../../brand/brand.css" if (root / "brand" / "brand.css").is_file() else "")}'
+        '</head>\n<body>\n<main class="page">\n'
         f'<header class="doc-head">\n<div class="kicker">BRACE</div>\n<h1>{esc(title)}</h1>\n</header>\n'
         f'<nav class="tabs" role="tablist">{tabs}</nav>\n'
         f'<div class="body space">\n{sections}\n</div>\n</main>\n{TABS_SCRIPT}</body>\n</html>\n')

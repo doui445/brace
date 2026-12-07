@@ -267,6 +267,15 @@ class CreativeSlideTests(unittest.TestCase):
         out = render.render_deck("---\ntitle: T\nlang: fr\n---\n::: mood\ntitle: M\n@image\nsrc: a.png\ncaption: c\n")
         self.assertIn(render.esc(render.catalogue("fr")["brand.deck.explore_placeholder"]), out)
 
+    def test_mood_image_is_linked_relative_to_the_output(self):
+        root = Path(tempfile.mkdtemp())
+        md_dir, out_dir = root / "agents" / "brand", root / "brand" / "presentations"
+        md_dir.mkdir(parents=True)
+        out_dir.mkdir(parents=True)
+        md = "---\ntitle: T\n---\n::: mood\ntitle: M\n@image\nsrc: ../designer/a.png\ncaption: c\n"
+        out = render.render_deck(md, base=md_dir, out=out_dir)
+        self.assertIn('src="../../agents/designer/a.png"', out)
+
     def test_mood_keeps_text_refs(self):
         out = render.render_deck("---\ntitle: T\n---\n::: mood\ntitle: M\n@ref\ntitle: Paper\ntake: margins\n")
         self.assertIn("Paper", out)
@@ -703,6 +712,19 @@ class RenderSpaceTests(unittest.TestCase):
             out = (root / "docs" / "brace" / "brand" / "index.html").read_text(encoding="utf-8")
             self.assertIn("Nothing here yet.", out)
             self.assertTrue((root / "docs" / "brace" / "brand" / "doc.css").is_file())
+
+    def test_space_wears_the_delivered_brand(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = project(d)
+            index = root / "docs" / "brace" / "brand" / "index.html"
+            self.assertEqual(run("space", str(root)).returncode, 0)
+            self.assertNotIn("brand.css", index.read_text(encoding="utf-8"))
+            (root / "brand").mkdir()
+            (root / "brand" / "brand.css").write_text(":root{}", encoding="utf-8")
+            self.assertEqual(run("space", str(root)).returncode, 0)
+            out = index.read_text(encoding="utf-8")
+            self.assertIn('href="../../../brand/brand.css"', out)
+            self.assertLess(out.index("doc.css"), out.index("brand.css"))
 
     def test_space_links_meeting_folders(self):
         with tempfile.TemporaryDirectory() as d:

@@ -25,9 +25,19 @@ criteria (`references/backstage.md`, before the creation):
    equal treatment).
 
 Generated images are for exploring only: they go to `brand/sources/`
-(out of git, `render.py sources`), never into a deliverable. In code mode
-the mood has no image: references, flat colours, type specimens, simple
-SVG patterns.
+(out of git, `render.py sources`), never into a deliverable.
+
+**A mood board is images.** Every route's `mood` slide shows at least
+three `@image` blocks; `@ref` cards add the references, never replace the
+images. Image mode (the client's tool, say Canva): generated
+explorations, made by whoever can reach the connector (an agent that
+cannot says so, and `brand` makes them in the session). Code mode: the
+designer draws simple SVG panels (colour fields in the route's palette, a
+type specimen, a pattern from the logo idea) into `brand/sources/`.
+
+**The tool modes chosen at the first contact are binding.** No agent
+falls back to another mode on its own; one that cannot use the chosen
+tool says so in its report, and the account director tells the client.
 
 ## The creative deck
 

@@ -6,6 +6,26 @@ abandoned. Effort S/M/L, value ⭐–⭐⭐⭐.
 
 ## Open
 
+- [ ] **Brand agency: what the 1.2 trial left open** (M, ⭐⭐⭐) — surfaced
+  2026-12-07 when closing BRACE's own 1.2 brand mission (the lessons
+  already fixed are in `JOURNAL.md`, 2026-12-07). (1) **Working files in
+  git**: the creative director's screenshot folders (`*-draft*`, 17 MB)
+  and `docs/brace/agents/designer/files/` (20 MB, copied into `brand/` at
+  the delivery) are left untracked; the skill must keep them out of git
+  itself, like `brand/sources/`. (2) **Tokens**: about 66 M tokens and
+  31 dollars over the three measured sessions (creative routes,
+  refinement, handover), the look alone above the 20 to 35 M the proposal
+  announced; Julie's context grew from 93k to 175k per request. Run the
+  team's work outside her session, `/clear` between meetings, fewer
+  creative-director rounds in one live meeting (four at the handover),
+  a lighter `track` skill loaded at every session. (3) **Slide types**:
+  persona portraits, a timeline, a first-class before/after of images.
+  (4) The portfolio question at the first contact was confusing, and the
+  portfolio does not wear the brand. (5) The 1.1 minutes are titled
+  "Compte rendu du rendez-vous N": retitle them. (6) The trial's voice
+  edits to `README.md` and `.claude-plugin/marketplace.json` wait for the
+  1.2.0 release, with the logo.
+
 - [ ] **Brand decks and documents: four rendering gaps seen at BRACE's
   handover** (S, ⭐⭐) — surfaced 2026-11-23. The palette slide prints
   ratios against pure white and black, not the brand's paper and ink; the
@@ -30,6 +50,9 @@ abandoned. Effort S/M/L, value ⭐–⭐⭐⭐.
   it, so logo SVGs, the 16 px zoom and application PNGs come out cropped.
   The refinement needs a whole-image block (contain, no placeholder) or a
   two-SVG `logo` slide to show both directions side by side.
+  2026-12-07: SVG and PNG images are now shown whole (`contain`) and the
+  placeholder no longer shows behind them; the two-SVG `logo` slide and
+  the card layout stay open.
 
 - [ ] **Help the user get the most out of their AI** (L, ⭐⭐⭐) — surfaced
   2026-11-07 at meeting 3 of the BRACE rebrand. People know their AI can

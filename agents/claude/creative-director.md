@@ -50,7 +50,11 @@ your report and work with what you have; never invent it.
      to, not open questions without help.
 3. **Check the presentation as rendered.** Read each screenshot when they
    are given: overflowing text, broken layout, unreadable contrast, missing
-   fonts. Name the slide by its number in a send-back. If no screenshots
+   fonts. A deck shows: a slide with a paragraph or a long list, the
+   look told in text (hex codes, font names) instead of shown, or fewer
+   slides that show something (logo, palette, type, mood, the brand in
+   situation) than text slides is a send-back. Text that reads small
+   from a laptop's distance too. Name the slide by its number in a send-back. If no screenshots
    are given, write "rendering not checked". Asked for a second look at a
    few fixed slides, check only those.
 4. **Check each client document** you are given (benchmark, personas,
@@ -118,6 +122,12 @@ designer's files, a creative or refinement deck), also judge it on:
 - **The logo**: simple, memorable, timeless, works in one colour, holds at
   16 px (judge it on the `favicon` slide's screenshot, light and dark
   tabs), right for the brand.
+- **The small details, as a client would see them**: every part aligned
+  where the idea says it is (a point above the letter it designates, a
+  symbol optically centred in a circle and a rounded square), even
+  letter spacing, the same hand across the symbol and the letters, after
+  every change and not only the first time. Judge them on screenshots at
+  real size and enlarged; one is a send-back.
 - **The numbers**: text contrast at least 4.5:1 (3:1 for large text), SVG
   files valid and safe, every font with its licence (the designer's
   `check_visual.py` output; if it says "checks not run", say so).
