@@ -272,7 +272,7 @@ def render_doc(text, css="doc.css", theme=None):
         '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
         f"<title>{esc(meta['title'])}</title>\n{metas}"
         f'<link rel="stylesheet" href="{esc(css)}">\n{_theme_link(theme)}</head>\n{body_tag}\n<main class="page">\n'
-        f'<header class="doc-head">\n<div class="kicker">BRACE</div>\n<h1>{esc(meta["title"])}</h1>\n{date}</header>\n'
+        f'<header class="doc-head">\n<h1>{esc(meta["title"])}</h1>\n{date}</header>\n'
         f'<div class="body">\n{md_to_html(body)}\n</div>\n'
         f'<footer class="doc-sign"><span>{sign}</span><span>BRACE</span></footer>\n'
         "</main>\n</body>\n</html>\n")
@@ -530,7 +530,9 @@ def _slide(s, n, total, footer, t=None, base=None, out=None):
         mark = inline_svg(svg if svg.is_absolute() or base is None else Path(base) / svg)
         tabs = "".join(
             f'    <div class="tab {tone}">'
-            + "".join(f'<span class="fav s{n}">{mark}</span>' for n in (16, 32, 48))
+            + "".join(f'<span class="fav s{n}"{"" if n == 16 else " aria-hidden=\"true\""}>'
+                      f'{mark if n == 16 else re.sub(r"<title>.*?</title>", "", mark, flags=re.S)}</span>'
+                      for n in (16, 32, 48))
             + "</div>\n" for tone in ("light", "dark"))
         out += ('  <div class="head">\n'
                 f'    <h2>{_lines(s.get("title"))}</h2>\n    <p>{i("why")}</p>\n  </div>\n'
@@ -1068,7 +1070,7 @@ def render_space(root):
         '<link rel="stylesheet" href="doc.css">\n'
         f'{_theme_link("../../../brand/brand.css" if (root / "brand" / "brand.css").is_file() else "")}'
         '</head>\n<body>\n<main class="page">\n'
-        f'<header class="doc-head">\n<div class="kicker">BRACE</div>\n<h1>{esc(title)}</h1>\n</header>\n'
+        f'<header class="doc-head">\n<h1>{esc(title)}</h1>\n</header>\n'
         f'<nav class="tabs" role="tablist">{tabs}</nav>\n'
         f'<div class="body space">\n{sections}\n</div>\n</main>\n{TABS_SCRIPT}</body>\n</html>\n')
 

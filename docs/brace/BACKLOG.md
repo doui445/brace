@@ -6,6 +6,16 @@ abandoned. Effort S/M/L, value ⭐–⭐⭐⭐.
 
 ## Open
 
+- [ ] **The agency's house style, redesigned** (M, ⭐⭐) — surfaced
+  2026-12-07 when the impeccable skill reviewed the 1.2 trial's decks and
+  documents. Already fixed: small labels grown and less tracked, title
+  emphasis set in roman, the "BRACE" kicker removed from documents. Left:
+  the warm cream paper (`--paper`, `--paper-2` in `deck.css` and
+  `doc.css`) reads as the default "tasteful AI" surface; choose the
+  agency's palette deliberately, then check the decks, documents and
+  client space again with impeccable (a client's brand still dresses them
+  through `brand.css`).
+
 - [ ] **Brand agency: what the 1.2 trial left open** (M, ⭐⭐⭐) — surfaced
   2026-12-07 when closing BRACE's own 1.2 brand mission (the lessons
   already fixed are in `JOURNAL.md`, 2026-12-07). (1) **Working files in
