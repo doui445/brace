@@ -97,6 +97,15 @@ class CompareMinorTests(unittest.TestCase):
 
 
 class MarkdownListTests(unittest.TestCase):
+    def test_image_line_becomes_a_figure(self):
+        out = render.md_to_html('Before\n\n![The logo on paper](../../../brand/logo.svg)\n\nAfter')
+        self.assertIn('<figure><img src="../../../brand/logo.svg" alt="The logo on paper">'
+                      '<figcaption>The logo on paper</figcaption></figure>', out)
+        self.assertIn("<p>After</p>", out)
+
+    def test_image_needs_a_line_of_its_own(self):
+        self.assertNotIn("<img", render.md_to_html("See ![x](a.png) here"))
+
     def test_wrapped_item_stays_in_its_item(self):
         out = render.md_to_html("- first line\n  goes on here\n- second")
         self.assertEqual(out.count("<li>"), 2)
@@ -183,6 +192,30 @@ class CreativeSlideTests(unittest.TestCase):
         self.assertIn("#2F3E46", out)
         self.assertIn("ink", out)
         self.assertRegex(out, r"\d+(\.\d+)?:1")
+
+    def test_palette_contrast_against_its_own_paper_and_ink(self):
+        out = render.render_deck("---\ntitle: T\n---\n::: palette\ntitle: P\n"
+                                 "swatch: #F5F1E8 | Paper | neutral\nswatch: #1B2A30 | Ink | neutral\n"
+                                 "swatch: #2F6F73 | Petrol | main\n")
+        on_paper = render.check_visual.contrast("#2F6F73", "#F5F1E8")
+        on_ink = render.check_visual.contrast("#2F6F73", "#1B2A30")
+        self.assertIn(f"{on_paper}:1 Paper", out)
+        self.assertIn(f"{on_ink}:1 Ink", out)
+        self.assertNotIn("Paper / ", out.split("Paper</b>")[1].split("</div>")[0])
+
+    def test_type_slide_text_font_named_in_itself_not_the_why(self):
+        out = render.render_deck("---\ntitle: T\n---\n::: type\ntitle: Ty\npair: Fraunces | Commit Mono\n"
+                                 "sample: Think\nwhy: Mono for commands\n")
+        self.assertIn('<p class="txt">Mono for commands</p>', out)
+        self.assertIn('<span style="font-family:&#x27;Commit Mono&#x27;, var(--sans)">Commit Mono</span>', out)
+
+    def test_logo_slide_shows_two_svgs_side_by_side(self):
+        self.write("a.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><circle r="4"/></svg>')
+        self.write("b.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><rect width="4" height="4"/></svg>')
+        out = render.render_deck("---\ntitle: T\n---\n::: logo\ntitle: L\nsvg: a.svg\nsvg: b.svg\n", base=self.tmp)
+        self.assertIn("<circle", out)
+        self.assertIn("<rect", out)
+        self.assertIn('class="mark two"', out)
 
     def test_palette_bad_colour_is_an_error(self):
         with self.assertRaises(render.RenderError):

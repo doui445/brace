@@ -119,7 +119,8 @@ The subset `render.py` renders: headings `#` to `###`, paragraphs, `-` and
 `1.` lists (a wrapped line joins its item; items indented by two spaces
 form one nested level, deeper ones go back to the first level), `---` alone on its
 line (a rule), tables (a header row, a `|---|` line, rows), `>` quotes,
-`[links](file.html)`, `**bold**`, `*italic*`, `` `code` ``. Anything else
+an image alone on its line (`![caption](path)`, the path relative to the
+rendered HTML, shown whole with its caption), `[links](file.html)`, `**bold**`, `*italic*`, `` `code` ``. Anything else
 shows as plain text. Never repeat the title as a `#` heading: the page
 shows it already. Links to other documents are relative
 (`2026-11-05-routes.html`).

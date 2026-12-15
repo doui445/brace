@@ -31,6 +31,10 @@ logic, its arc and the brand. Never the client's raw words pasted in.
   meeting. A teammate works on it in the background while the discussion
   goes on; the updated document comes back with the change highlighted,
   never a new deck.
+- **A light intent gets a light retouch.** "Slightly too grey" changes
+  one dose (a surface, a shade), never the whole page; the validated
+  version stays the reference, and each round is measured against it,
+  not against the last retouch.
 - **A big change** (a direction rejected, a territory, a set of names,
   the routes): never improvised. Dig into why (what is missing, what felt
   off), reframe in the console with the questions in one batch, commit to

@@ -45,7 +45,9 @@ read it before writing a deck. Work on `draft.html`; after the creative
 director's review, render the final version as
 `presentations/<NN-phase>/<YYYY-MM-DD>-<meeting>.html`, in the folder of
 its meeting (`03-strategy`, `04-naming`, `05-creation`, `06-refinement`,
-`07-delivery`; `references/documents.md`). Keep every final version;
+`07-delivery`; `references/documents.md`). The number belongs to the
+phase, never to the meeting's rank: without a naming meeting, creation
+stays `05-creation`. Keep every final version;
 overwrite only the draft.
 
 **The syntax.** A front matter (`title`, `lang` the working language,
@@ -64,9 +66,9 @@ everywhere.
 | `refs` | `meta`, `title`, `intro`, `foot` | `@ref` (`mark`, `title`, `text`, `take`, `src`) |
 | `reco` | `meta`, `eyebrow`, `title`, `lede`, `item` (repeat), `next` (label, pipe, text), `foot` | |
 | `doc` | `meta`, `title`, `intro`, `ask`, `foot`, then free Markdown | |
-| `palette` | `meta`, `title`, `intro`, `swatch` (repeat: hex, pipe, name, pipe, role: `main`, `accent` or `neutral`), `foot` | |
-| `type` | `meta`, `title`, `pair` (display font, pipe, text font), `sample`, `why`, `foot` | |
-| `logo` | `meta`, `title`, `svg` (a path, relative to the deck's Markdown), `why`, `foot` | |
+| `palette` | `meta`, `title`, `intro`, `swatch` (repeat: hex, pipe, name, pipe, role: `main`, `accent` or `neutral`), `foot`: each chip shows its contrast on the palette's lightest and darkest colours | |
+| `type` | `meta`, `title`, `pair` (display font, pipe, second font), `sample`, `why`, `foot`: `sample` is set in the first font, each font's name in itself, `why` in the deck's text | |
+| `logo` | `meta`, `title`, `svg` (a path, relative to the deck's Markdown; a second `svg` puts two versions side by side), `why`, `foot` | |
 | `favicon` | `meta`, `title`, `svg` (the favicon), `why`, `foot`: the symbol at 16, 32 and 48 px, on a light and a dark tab | |
 | `mood` | `meta`, `title`, `intro`, `foot` | `@ref`, `@image` (`src`, `caption`) |
 

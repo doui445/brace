@@ -1569,3 +1569,10 @@ conversation (93k to 175k per request). Agents now return the path and
 a five-line summary; one creative-director review per live meeting; on
 resume the agency reads only what the meeting needs. The lighter `track`
 skill waits for the lighter-files work.
+
+Rendering gaps from the handover fixed in `render.py`, `deck.css` and
+`doc.css`: palette contrast on the brand's paper and ink, the type
+slide no longer sets its explanation in the second font, two logos side
+by side, mood reference cards filled, images in documents, the folder
+number tied to the phase. Checked on screenshots of a test deck and
+document. Also the light-retouch rule in `references/adjustments.md`.

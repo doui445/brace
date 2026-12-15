@@ -84,3 +84,8 @@ body.board .doc-sign { margin-top: 24px; }
   .tabbed .space .panel-title { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
   .tabbed .space .panel + .panel { margin-top: 40px; }
 }
+
+/* Images in a document: shown whole, never cropped. */
+.body figure { margin: 28px 0; }
+.body figure img { display: block; max-width: 100%; height: auto; max-height: 70vh; object-fit: contain; }
+.body figcaption { margin-top: 8px; font-size: 14px; color: var(--ink-3); }

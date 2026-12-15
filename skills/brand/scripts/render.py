@@ -208,6 +208,13 @@ def md_to_html(text):
             body = "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>" for r in rows)
             out.append(f"<table><thead><tr>{cells}</tr></thead><tbody>{body}</tbody></table>")
             continue
+        img = re.fullmatch(r"!\[([^\]]*)\]\(([^)\s]+)\)", line.strip())
+        if img:
+            alt = esc(img.group(1))
+            cap = f"<figcaption>{inline(img.group(1))}</figcaption>" if img.group(1) else ""
+            out.append(f'<figure><img src="{esc(img.group(2))}" alt="{alt}">{cap}</figure>')
+            i += 1
+            continue
         if line.strip() == "---":
             out.append("<hr>")
             i += 1
@@ -432,15 +439,29 @@ def _ref(b):
             f'      <div class="src">{inline(b.get("src"), "b")}</div>\n    </div>\n')
 
 
-def _swatch(value):
-    colour, name, role = (list(x.strip() for x in value.split(" | ")) + ["", ""])[:3]
+def _swatches(values):
+    """The palette's chips. Each shows its contrast against the palette's own
+    lightest and darkest colours (the brand's paper and ink), never pure
+    white and black; a palette of one colour falls back on those."""
+    parsed = [(list(x.strip() for x in v.split(" | ")) + ["", ""])[:3] for v in values]
     try:
-        on_white, on_black = check_visual.contrast(colour, "#ffffff"), check_visual.contrast(colour, "#000000")
+        lum = [check_visual._luminance(c) for c, _, _ in parsed]
     except ValueError as e:
         raise RenderError(f"palette: {e}")
-    return (f'    <div class="swatch {esc(role)}"><div class="chip" style="background:{esc(colour)}"></div>\n'
-            f'      <b>{inline(name, "b")}</b><code>{esc(colour.upper())}</code>\n'
-            f'      <span>{on_white}:1 / {on_black}:1</span></div>\n')
+    if len(parsed) > 1:
+        light, dark = parsed[lum.index(max(lum))], parsed[lum.index(min(lum))]
+        grounds = [(light[0], light[1]), (dark[0], dark[1])]
+    else:
+        grounds = [("#ffffff", "white"), ("#000000", "black")]
+    out = ""
+    for colour, name, role in parsed:
+        ratios = " / ".join(
+            f"{check_visual.contrast(colour, g)}:1 {inline(gname, 'b')}"
+            for g, gname in grounds if g.lower() != colour.lower())
+        out += (f'    <div class="swatch {esc(role)}"><div class="chip" style="background:{esc(colour)}"></div>\n'
+                f'      <b>{inline(name, "b")}</b><code>{esc(colour.upper())}</code>\n'
+                f'      <span>{ratios}</span></div>\n')
+    return out
 
 
 def _image_src(src, base, out):
@@ -504,7 +525,7 @@ def _slide(s, n, total, footer, t=None, base=None, out=None):
     elif s.kind == "palette":
         out += ('  <div class="head">\n'
                 f'    <h2>{_lines(s.get("title"))}</h2>\n    <p>{i("intro")}</p>\n  </div>\n'
-                '  <div class="swatches">\n' + "".join(_swatch(v) for v in s.all("swatch")) + "  </div>\n")
+                '  <div class="swatches">\n' + _swatches(s.all("swatch")) + "  </div>\n")
     elif s.kind == "type":
         if not s.get("pair"):
             raise RenderError("a type slide needs pair: <display font> | <text font>")
@@ -512,16 +533,19 @@ def _slide(s, n, total, footer, t=None, base=None, out=None):
         out += ('  <div class="specimen">\n'
                 f'    <h2>{_lines(s.get("title"))}</h2>\n'
                 f'    <div class="big" style="font-family:{esc(repr(display))}, var(--serif)">{i("sample")}</div>\n'
-                f'    <p class="txt" style="font-family:{esc(repr(text))}, var(--sans)">{i("why")}</p>\n'
-                f'    <div class="fonts"><b>{inline(display, "b")}</b><span>{inline(text, "b")}</span></div>\n'
+                f'    <p class="txt">{i("why")}</p>\n'
+                f'    <div class="fonts"><b style="font-family:{esc(repr(display))}, var(--serif)">{inline(display, "b")}</b>'
+                f'<span style="font-family:{esc(repr(text))}, var(--sans)">{inline(text, "b")}</span></div>\n'
                 "  </div>\n")
     elif s.kind == "logo":
         if not s.get("svg"):
             raise RenderError("a logo slide needs svg: <path to the SVG>")
-        svg = Path(s.get("svg"))
-        svg = svg if svg.is_absolute() or base is None else Path(base) / svg
+        marks = "".join(
+            inline_svg(p if p.is_absolute() or base is None else Path(base) / p)
+            for p in map(Path, s.all("svg")))
+        two = " two" if len(s.all("svg")) > 1 else ""
         out += ('  <div class="reveal">\n'
-                f'    <div class="mark">{inline_svg(svg)}</div>\n'
+                f'    <div class="mark{two}">{marks}</div>\n'
                 f'    <h2>{_lines(s.get("title"))}</h2>\n    <p>{i("why")}</p>\n  </div>\n')
     elif s.kind == "favicon":
         if not s.get("svg"):

@@ -35,6 +35,13 @@ the bump, a release never breaks an existing project. The version lives in
   neutral placeholder where they are absent.
 
 ### Changed
+- Decks: the palette shows each colour's contrast on the palette's own
+  paper and ink; the type slide sets each font's name in itself and the
+  explanation in the deck's text; a `logo` slide takes two SVGs side by
+  side; mood reference cards no longer look like missing images.
+- Documents show images (`![caption](path)` alone on its line), whole.
+- A light remark gets a light retouch, measured against the validated
+  version.
 - Fewer tokens in a brand mission: an agent that saved its report
   returns only the path and a five-line summary; one creative-director
   review per live meeting; on resume, the agency reads only what the

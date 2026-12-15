@@ -41,7 +41,7 @@ abandoned. Effort S/M/L, value ⭐–⭐⭐⭐.
   edits to `README.md` and `.claude-plugin/marketplace.json` wait for the
   1.2.0 release, with the logo.
 
-- [ ] **Brand decks and documents: four rendering gaps seen at BRACE's
+- [x] **Brand decks and documents: four rendering gaps seen at BRACE's
   handover** (S, ⭐⭐) — surfaced 2026-11-23. The palette slide prints
   ratios against pure white and black, not the brand's paper and ink; the
   type slide shows its second font as body text (a mono pair puts the
@@ -51,8 +51,8 @@ abandoned. Effort S/M/L, value ⭐–⭐⭐⭐.
   splits. Also: on a light remark ("slightly too grey") the agency
   retouched the whole page; say in `references/adjustments.md` that a
   light intent gets a light retouch, the validated version staying the
-  reference.
-- [ ] **Mood slide: reference cards look like missing images** (S, ⭐⭐) —
+  reference. Fixed 2026-12-15, the light-retouch rule included.
+- [x] **Mood slide: reference cards look like missing images** (S, ⭐⭐) —
   surfaced 2026-11-18 at the creative meeting of the BRACE rebrand. In
   code mode the `mood` slide's `@ref` cards keep a tall empty white area
   under the text, so the client asked whether images failed to load. Fix
@@ -66,8 +66,10 @@ abandoned. Effort S/M/L, value ⭐–⭐⭐⭐.
   The refinement needs a whole-image block (contain, no placeholder) or a
   two-SVG `logo` slide to show both directions side by side.
   2026-12-07: SVG and PNG images are now shown whole (`contain`) and the
-  placeholder no longer shows behind them; the two-SVG `logo` slide and
-  the card layout stay open.
+  placeholder no longer shows behind them. 2026-12-15: the cards' mark
+  fills the empty area, a `logo` slide takes two SVGs side by side, and
+  the folder number belongs to the phase (`05-creation` even without a
+  naming meeting).
 
 - [ ] **Folder organisation and a default `ARCHITECTURE.md`** (M, ⭐⭐⭐)
   — surfaced 2026-12-15. BRACE knows how to sort and tidy a project's
