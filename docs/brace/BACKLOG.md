@@ -12,7 +12,9 @@ abandoned. Effort S/M/L, value ⭐–⭐⭐⭐.
   recommendations (its paper is the same warm cream impeccable flags), and
   the brand must be flawless before it is offered to clients. Then it
   dresses the agency's house style and the portfolio (below), and the
-  logo, avatar and share image go on the README and GitHub.
+  logo, avatar and share image go on the README and GitHub. 2026-12-15:
+  the November look and its renders removed for a clean base, the logo
+  family archived in `docs/brace/brand/archive/2026-11-27/`.
 
 - [ ] **The agency's house style, redesigned** (M, ⭐⭐) — surfaced
   2026-12-07 when the impeccable skill reviewed the 1.2 trial's decks and

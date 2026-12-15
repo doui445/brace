@@ -1596,3 +1596,16 @@ without the logo: BRACE's own look will be rebranded by impeccable's
 standards with the released 1.2.0, a real version, and the logo, avatar
 and share image come with that rebrand.
 
+## 2026-12-15 — The November look removed, a clean base for the rebrand
+
+At the owner's request, everything from the November look and every
+rendered page went: `brand/` at the root, `VISUAL.md`, the client
+space's presentations, documents and styles, and the art director's,
+designer's and creative director's folders. Kept: the substance
+validated in 1.1 (`VOICE.md`, which the voice check reads,
+`STRATEGY.md`, `FOUNDATIONS.md`, `BRIEF.md`, `DECISIONS.md`,
+`SESSIONS.md`) and the Markdown reports of the other agents. The logo
+family is archived in `brand/archive/2026-11-27/logo/`, its sources next
+to it out of git. Links from `SESSIONS.md` to the rendered pages are
+dead until the next render.
+
