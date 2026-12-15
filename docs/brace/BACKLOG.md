@@ -16,6 +16,13 @@ abandoned. Effort S/M/L, value ⭐–⭐⭐⭐.
   the November look and its renders removed for a clean base, the logo
   family archived in `docs/brace/brand/archive/2026-11-27/`.
 
+- [ ] **The client space, redesigned** (M, ⭐⭐) — raised 2026-12-15 by
+  the owner during the look rebrand. The page should carry a visible
+  "client space" title (in the working language), not only the brand's
+  name. And it needs a real redesign: the owner finds it not very
+  aesthetic, and it does not feel like a client space yet. Goes with the
+  house style below, once BRACE's new identity is settled.
+
 - [ ] **The agency's house style, redesigned** (M, ⭐⭐) — surfaced
   2026-12-07 when the impeccable skill reviewed the 1.2 trial's decks and
   documents. Already fixed: small labels grown and less tracked, title
