@@ -3,7 +3,7 @@
   "owner": {
     "name": "doui445"
   },
-  "description": "BRACE, a plugin for your AI agent: it asks, writes down what you decide, and keeps all your projects on one page. For Claude Code, it also works with Antigravity. This marketplace also carries the update for people coming from the earlier plugin.",
+  "description": "BRACE turns your AI agent into an assistant you can agree with. A free plugin for Claude Code, it also works with Antigravity. This marketplace also carries the update for people coming from the earlier plugin.",
   "plugins": [
     {
       "name": "brace",

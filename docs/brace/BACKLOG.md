@@ -6,6 +6,14 @@ abandoned. Effort S/M/L, value ⭐–⭐⭐⭐.
 
 ## Open
 
+- [ ] **Rebrand BRACE's look, by impeccable's standards** (L, ⭐⭐⭐) —
+  decided 2026-12-15 by the owner. The identity delivered on 2026-11-27 is
+  not settled: BRACE's look is redone following impeccable's
+  recommendations (its paper is the same warm cream impeccable flags), and
+  the brand must be flawless before it is offered to clients. Then it
+  dresses the agency's house style and the portfolio (below), and the
+  logo, avatar and share image go on the README and GitHub.
+
 - [ ] **The agency's house style, redesigned** (M, ⭐⭐) — surfaced
   2026-12-07 when the impeccable skill reviewed the 1.2 trial's decks and
   documents. Already fixed: small labels grown and less tracked, title
@@ -14,10 +22,11 @@ abandoned. Effort S/M/L, value ⭐–⭐⭐⭐.
   `doc.css`) reads as the default "tasteful AI" surface; choose the
   agency's palette deliberately, then check the decks, documents and
   client space again with impeccable (a client's brand still dresses them
-  through `brand.css`). The portfolio takes BRACE's identity then too
-  (owner, 2026-12-15).
+  through `brand.css`). Waits for the rebrand above: the house style
+  becomes BRACE's identity once it is settled. The portfolio always
+  wears BRACE's identity, never a client's (owner, 2026-12-15).
 
-- [ ] **Brand agency: what the 1.2 trial left open** (M, ⭐⭐⭐) — surfaced
+- [x] **Brand agency: what the 1.2 trial left open** (M, ⭐⭐⭐) — surfaced
   2026-12-07 when closing BRACE's own 1.2 brand mission (the lessons
   already fixed are in `JOURNAL.md`, 2026-12-07). (1) **Working files in
   git**: the creative director's screenshot folders (`*-draft*`, 17 MB)
@@ -46,7 +55,8 @@ abandoned. Effort S/M/L, value ⭐–⭐⭐⭐.
   the house style. (5) The 1.1 minutes are titled
   "Compte rendu du rendez-vous N": retitle them. Done 2026-12-15. (6) The trial's voice
   edits to `README.md` and `.claude-plugin/marketplace.json` wait for the
-  1.2.0 release, with the logo.
+  1.2.0 release, with the logo. Shipped in 1.2.0 (2026-12-15), the logo
+  waits for the rebrand.
 
 - [x] **Brand decks and documents: four rendering gaps seen at BRACE's
   handover** (S, ⭐⭐) — surfaced 2026-11-23. The palette slide prints

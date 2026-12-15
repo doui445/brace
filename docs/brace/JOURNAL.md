@@ -1587,3 +1587,12 @@ everything wrong with it was fixed (two different wordings, the file
 name first, no reason given, asked inside a brand meeting). The
 portfolio wears BRACE's identity once it is settled, with the house
 style (owner's call).
+
+## 2026-12-15 — BRACE 1.2.0 prepared
+
+Release prepared on `feat/brand-face`: the brand's look in `brace:brand`
+and everything the trial left open. The owner chose to release now
+without the logo: BRACE's own look will be rebranded by impeccable's
+standards with the released 1.2.0, a real version, and the logo, avatar
+and share image come with that rebrand.
+

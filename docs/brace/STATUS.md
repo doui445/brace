@@ -5,7 +5,7 @@ uses_git: true
 repo: https://github.com/doui445/brace
 stack: [Bash, Python, Markdown]
 last_updated: 2026-12-15
-next_milestone: "BRACE 1.2: the brand's face in brace:brand"
+next_milestone: "BRACE's own look, rebranded by impeccable's standards"
 reminders_list: "Project tracker"
 category: "Skill Claude"
 backlog_model: "adopté"
@@ -54,6 +54,15 @@ pass from that trial, reviewed and checked in a headless browser.
 Published: tag, GitHub release with the announcement, the repo's
 description and topics, a "New in 1.1" paragraph in the README.
 
+**BRACE 1.2.0** (2026-12-15): `brace:brand` makes the brand's look too
+(logo, colours, type, applications, the files in `brand/`), in the same
+mission as the strategy, with two more agents (`art-director`,
+`designer`) and the client's own design tools or code. Tried for real on
+BRACE's own look (delivered 2026-11-27), then everything the trial left
+open was fixed: the agency's voice, working files out of git, fewer
+tokens per mission, rendering gaps, three slide types, the portfolio
+question.
+
 ### Known gaps
 
 - A tool session left open since before the swap keeps the old plugin
@@ -62,14 +71,11 @@ description and topics, a "New in 1.1" paragraph in the README.
 
 ## Next 3 actions
 
-1. **Release 1.2.0**: the trial is delivered (2026-11-27) and its lessons
-   are in the skill (2026-12-07). Fix what it left open first
-   (`BACKLOG.md`, "what the 1.2 trial left open": working files out of
-   git, tokens), then merge `feat/brand-face` and release; at release,
-   put the logo on the README and the avatar and share image on GitHub.
-2. **1.3 = `brace:design`**, after lightening the README and the heavy
-   files; the Antigravity copy update and the `AGENTS.md` tidy come after
-   it.
-3. **Social networks**: BRACE has none yet; talk it over with the owner
-   (which networks, what name, who posts), then the announcement's short
-   post can go out.
+1. **Publish 1.2.0**: GitHub release with a short announcement; the
+   logo, avatar and share image wait for the rebrand.
+2. **Rebrand BRACE's look by impeccable's standards** (owner,
+   2026-12-15), run with the released 1.2.0: the brand must be flawless
+   before clients see it; it then becomes the agency's house style and
+   the portfolio's look.
+3. **1.3 = `brace:design`**, after lightening the files read at every
+   session; social networks still to talk over with the owner.

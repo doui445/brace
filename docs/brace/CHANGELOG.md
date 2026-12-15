@@ -14,6 +14,8 @@ the bump, a release never breaks an existing project. The version lives in
 
 ## [Unreleased]
 
+## [1.2.0] — 2026-12-15
+
 ### Added
 - Three slide types: `persona` (one per slide), `timeline` (steps in
   order, who does what) and `before-after` (two images, shown whole).
@@ -37,6 +39,15 @@ the bump, a release never breaks an existing project. The version lives in
   neutral placeholder where they are absent.
 
 ### Changed
+- The agency's voice, from the first trial of the look: the account
+  director speaks first and in her own voice, trade terms in plain words
+  (a lexicon), every question stands on its own, true tenses; tools on
+  the computer are looked up, never asked; the client's design skills
+  are offered as a second review of what is built in code. Decks show,
+  documents explain; the client space wears the brand once it exists and
+  fits a phone.
+- README and marketplace description in the brand's voice, with a "New
+  in 1.2" paragraph.
 - `track`: the portfolio question says in plain words what the page is,
   why it is asked now and what each answer changes; asked with the
   language question, never in the middle of a brand meeting.

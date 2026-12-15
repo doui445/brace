@@ -703,3 +703,19 @@ rationale for the pre-2026-08-30 entries lives in the local (gitignored)
 - **Rejected**: the look as a later phase sold on its own; uniform tool
   support across hosts; a legal expert in the team (an AI cannot vouch
   that a name can be filed).
+
+## 2026-12-15 — BRACE's look is redone before clients see it
+
+- **Context**: the impeccable review flags the agency's warm cream paper
+  as the default "tasteful AI" surface, and BRACE's identity delivered on
+  2026-11-27 uses the same paper.
+- **Chosen**: the owner does not count that identity as settled. BRACE's
+  look is rebranded following impeccable's recommendations, and must be
+  flawless before it is offered to clients. Once settled it becomes the
+  agency's house style (decks, documents, the client space until the
+  client's own brand takes over) and the portfolio's look. The portfolio
+  always wears BRACE's identity, never a client's.
+- **Rejected**: a neutral house style distinct from BRACE (a second
+  identity to design and maintain, nothing more for the client); using
+  the 2026-11-27 identity as it is.
+
