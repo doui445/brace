@@ -14,7 +14,8 @@ abandoned. Effort S/M/L, value ⭐–⭐⭐⭐.
   `doc.css`) reads as the default "tasteful AI" surface; choose the
   agency's palette deliberately, then check the decks, documents and
   client space again with impeccable (a client's brand still dresses them
-  through `brand.css`).
+  through `brand.css`). The portfolio takes BRACE's identity then too
+  (owner, 2026-12-15).
 
 - [ ] **Brand agency: what the 1.2 trial left open** (M, ⭐⭐⭐) — surfaced
   2026-12-07 when closing BRACE's own 1.2 brand mission (the lessons
@@ -37,7 +38,12 @@ abandoned. Effort S/M/L, value ⭐–⭐⭐⭐.
   persona portraits, a timeline, a first-class before/after of images. Done
   2026-12-15: `persona`, `timeline`, `before-after`.
   (4) The portfolio question at the first contact was confusing, and the
-  portfolio does not wear the brand. (5) The 1.1 minutes are titled
+  portfolio does not wear the brand. 2026-12-15: nobody remembers what confused;
+  the question was rewritten in plain words (what, why now, what each
+  answer changes), one wording instead of two, asked with the language
+  question and never in the middle of a brand meeting. The portfolio
+  wears BRACE's identity once it is settled (owner, 2026-12-15), with
+  the house style. (5) The 1.1 minutes are titled
   "Compte rendu du rendez-vous N": retitle them. Done 2026-12-15. (6) The trial's voice
   edits to `README.md` and `.claude-plugin/marketplace.json` wait for the
   1.2.0 release, with the logo.

@@ -37,6 +37,9 @@ the bump, a release never breaks an existing project. The version lives in
   neutral placeholder where they are absent.
 
 ### Changed
+- `track`: the portfolio question says in plain words what the page is,
+  why it is asked now and what each answer changes; asked with the
+  language question, never in the middle of a brand meeting.
 - Decks: the palette shows each colour's contrast on the palette's own
   paper and ink; the type slide sets each font's name in itself and the
   explanation in the deck's text; a `logo` slide takes two SVGs side by

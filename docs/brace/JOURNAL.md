@@ -1581,3 +1581,9 @@ Three slide types added from the handover's lessons: `persona`,
 `timeline` and `before-after`, checked on screenshots in French.
 The three 1.1 minutes retitled by their subject, re-rendered with the
 client space.
+
+The portfolio question: nobody remembers what confused at the trial, so
+everything wrong with it was fixed (two different wordings, the file
+name first, no reason given, asked inside a brand meeting). The
+portfolio wears BRACE's identity once it is settled, with the house
+style (owner's call).
