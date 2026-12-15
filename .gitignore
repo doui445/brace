@@ -15,3 +15,5 @@ __pycache__/
 
 # Impeccable design-hook config (local, per machine).
 /.impeccable/
+/docs/brace/agents/creative-director/*-draft*/
+/docs/brace/agents/designer/files/

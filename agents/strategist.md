@@ -189,5 +189,10 @@ the brief, never from memory.
   `docs/brace/STATUS.md` (its move is pending): never create `docs/brace/`
   there.
 
-Your final message is always the full report, so that whoever launched you
-can show it to the user.
+Once the report is saved, your final message is its path and a summary
+of five lines at most: what you found or made, what the user must
+decide, what is missing. Whoever launched you opens the file when it
+needs it, so the report never fills their conversation twice. When you
+could not save it (not tracked, or the write was refused), your final
+message is the full report, so that whoever launched you can show it
+to the user.

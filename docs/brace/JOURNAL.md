@@ -1550,3 +1550,22 @@ the grey text meets 4.5:1. A save refused by the host gets one sentence
 and a retry; plugin files are never edited during a mission. Token
 readings: about 66 M tokens and 31 dollars over the three measured
 sessions; what is still open is in `BACKLOG.md`.
+
+## 2026-12-15 — Working files out of git, three ideas logged
+
+`render.py sources` now also keeps the agency's working files out of git
+(the creative director's `*-draft*` screenshots and
+`docs/brace/agents/designer/files/`), and the skill runs it before the
+first draft is shot; applied to this repo, the 37 MB of untracked
+folders are ignored, and the 1.1 screenshots committed on 2026-11-06 are
+untracked (still on disk and in the history). Logged in `BACKLOG.md`: folder organisation with a default
+`ARCHITECTURE.md` for every project, and a review of the files read at
+every session plus a conciseness check before each write. Also logged: sub-projects that become
+self-contained leaf projects, inheriting from their parent.
+
+Tokens, from the 1.2 readings: every agent returned its full report
+even once saved, so each one piled into the account director's
+conversation (93k to 175k per request). Agents now return the path and
+a five-line summary; one creative-director review per live meeting; on
+resume the agency reads only what the meeting needs. The lighter `track`
+skill waits for the lighter-files work.

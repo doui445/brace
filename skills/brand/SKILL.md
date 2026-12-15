@@ -166,7 +166,9 @@ At the project's root, once the look is validated and delivered:
 `brand/` (the logo family, the favicon, `og.png`, `brand.css`, the fonts
 their licence lets us host) and `brand/sources/` (source files and
 exploration images, kept out of git by `render.py sources`). The designer
-works in its own folder; the agency moves the validated files into place
+works in its own folder, out of git like the creative director's
+screenshots: run `render.py sources "<root>"` before the first draft is
+shot (nothing to do without git); the agency moves the validated files into place
 at the delivery, and never overwrites a `brand/` folder that holds
 something else (ask).
 
@@ -337,7 +339,9 @@ mention it lightly.
 **Pausing.** The client may stop at any point: keep `brand_stage` where it
 is. On resume, finish any work left half done, then say where we are. A
 report or document already filed in `docs/brace/agents/` is reused, never
-redone.
+redone. Read only what the meeting needs: the last `SESSIONS.md`
+entry, the last minutes, `BRIEF.md`, and the documents this meeting
+presents; never the whole folder nor every past report.
 
 ## Saving
 
@@ -411,7 +415,9 @@ tracked"), the paths of `BRIEF.md` and of the reports to read, the working
 and the brand's languages, and, for a client document, its first name,
 role, its `doc:` and `phase:` and the meeting number (from the catalogue
 and the plan). It writes only in its own folder,
-`docs/brace/agents/<agent>/`; its final message holds its whole report.
+`docs/brace/agents/<agent>/`; its final message gives the file's path
+and a five-line summary (the whole report only when it could not save
+it). Open the file when the work needs it, never by reflex.
 
 - Claude Code: the Agent tool with `subagent_type: "brace:<agent>"`, in
   the background. A BRACE hook lets an agent write in its own folder

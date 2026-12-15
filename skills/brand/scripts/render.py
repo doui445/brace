@@ -5,7 +5,7 @@ Usage:
   render.py doc  <src.md> <dst.html>   a written document (benchmark, minutes...)
   render.py deck <src.md> <dst.html>   a presentation (see references/presentation.md)
   render.py space <project-root>       the client space, docs/brace/brand/index.html
-  render.py sources <project-root>     keep brand/sources/ out of git (.gitignore)
+  render.py sources <project-root>     keep brand/sources/ and working files out of git
 
 Every render copies deck.css, doc.css and fonts/ next to its output when
 they are missing. Exit 0 rendered, 1 bad input (message on stderr).
@@ -1128,16 +1128,25 @@ def _exclude(root, add=(), drop=()):
 
 
 SOURCES_LINE = "/brand/sources/"
+# The agency's working files: the creative director's screenshots and the
+# designer's files (copied into brand/ at the delivery). Never deliverables.
+IGNORED_LINES = (
+    SOURCES_LINE,
+    "/docs/brace/agents/creative-director/*-draft*/",
+    "/docs/brace/agents/designer/files/",
+)
 
 
 def ignore_sources(root):
-    """Keep brand/sources/ (source files, exploration images) out of git, in
-    the project's .gitignore (created if needed, never rewritten)."""
+    """Keep brand/sources/ and the agency's working files out of git, in the
+    project's .gitignore (created if needed, only ever appended to)."""
     path = Path(root) / ".gitignore"
     text = _read(path)
-    if SOURCES_LINE in text.split("\n"):
+    have = text.split("\n")
+    missing = [x for x in IGNORED_LINES if x not in have]
+    if not missing:
         return
-    path.write_text(text + ("" if not text or text.endswith("\n") else "\n") + SOURCES_LINE + "\n", encoding="utf-8")
+    path.write_text(text + ("" if not text or text.endswith("\n") else "\n") + "\n".join(missing) + "\n", encoding="utf-8")
 
 
 def write_shortcut(root, data):

@@ -191,7 +191,17 @@ class IgnoreSourcesTests(unittest.TestCase):
             root = Path(d)
             (root / ".gitignore").write_text("node_modules/", encoding="utf-8")
             render.ignore_sources(root)
-            self.assertEqual((root / ".gitignore").read_text(encoding="utf-8"), "node_modules/\n/brand/sources/\n")
+            self.assertEqual((root / ".gitignore").read_text(encoding="utf-8"), "node_modules/\n" + "\n".join(render.IGNORED_LINES) + "\n")
+
+    def test_working_files_ignored(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            render.ignore_sources(root)
+            text = (root / ".gitignore").read_text(encoding="utf-8")
+            self.assertIn("/docs/brace/agents/creative-director/*-draft*/\n", text)
+            self.assertIn("/docs/brace/agents/designer/files/\n", text)
+            render.ignore_sources(root)
+            self.assertEqual((root / ".gitignore").read_text(encoding="utf-8"), text)
 
     def test_sources_command(self):
         with tempfile.TemporaryDirectory() as d:

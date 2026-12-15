@@ -99,7 +99,9 @@ reaches the client.
 ## The rendered draft
 
 Before the deck's review, shoot one PNG per slide into the creative
-director's folder (`<skill>` is this skill's folder):
+director's folder (`<skill>` is this skill's folder). These screenshots
+are working files: `render.py sources "<root>"` keeps them out of git,
+run it once before the first shot.
 
 ```bash
 bash "<skill>/scripts/shoot_deck.sh" \
@@ -126,8 +128,8 @@ director without screenshots; it writes "rendering not checked".
 
 ## When an agent cannot write
 
-The agent returns its report or document in its final message: save it
-yourself as `docs/brace/agents/<agent>/<YYYY-MM-DD>-<subject>.md`. That is
+The agent returns its full report or document in its final message
+(otherwise only the path and a summary): save it yourself as `docs/brace/agents/<agent>/<YYYY-MM-DD>-<subject>.md`. That is
 the planned path where the platform does not let agents write, not an
 error. Either way, check the file is on disk before relying on it.
 

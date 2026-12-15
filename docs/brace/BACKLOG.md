@@ -22,13 +22,18 @@ abandoned. Effort S/M/L, value ⭐–⭐⭐⭐.
   git**: the creative director's screenshot folders (`*-draft*`, 17 MB)
   and `docs/brace/agents/designer/files/` (20 MB, copied into `brand/` at
   the delivery) are left untracked; the skill must keep them out of git
-  itself, like `brand/sources/`. (2) **Tokens**: about 66 M tokens and
+  itself, like `brand/sources/`. Fixed 2026-12-15: `render.py sources`
+  also ignores them, run before the first draft is shot; the 1.1
+  screenshots committed on 2026-11-06 stay in git. (2) **Tokens**: about 66 M tokens and
   31 dollars over the three measured sessions (creative routes,
   refinement, handover), the look alone above the 20 to 35 M the proposal
   announced; Julie's context grew from 93k to 175k per request. Run the
   team's work outside her session, `/clear` between meetings, fewer
   creative-director rounds in one live meeting (four at the handover),
-  a lighter `track` skill loaded at every session. (3) **Slide types**:
+  a lighter `track` skill loaded at every session. Done 2026-12-15:
+  agents return a path and a summary, one review per live meeting, a
+  lean resume; the lighter `track` goes to "Lighter files read at every
+  session". (3) **Slide types**:
   persona portraits, a timeline, a first-class before/after of images.
   (4) The portfolio question at the first contact was confusing, and the
   portfolio does not wear the brand. (5) The 1.1 minutes are titled
@@ -63,6 +68,49 @@ abandoned. Effort S/M/L, value ⭐–⭐⭐⭐.
   2026-12-07: SVG and PNG images are now shown whole (`contain`) and the
   placeholder no longer shows behind them; the two-SVG `logo` slide and
   the card layout stay open.
+
+- [ ] **Folder organisation and a default `ARCHITECTURE.md`** (M, ⭐⭐⭐)
+  — surfaced 2026-12-15. BRACE knows how to sort and tidy a project's
+  folders. Every tracked project gets an `ARCHITECTURE.md` by default
+  (today optional, asked at bootstrap for a complex project), instead of
+  that knowledge sitting in `CLAUDE.md`: for code, the architecture as
+  today; for every project, code or not, how the folder is organised, the
+  sorting rules, and where each kind of thing goes. BRACE reads it before
+  filing anything and proposes a tidy when the folder drifts from it. To
+  settle: what moves out of `CLAUDE.md`, how existing projects get one
+  (the re-prompt infra), and how tidying is proposed (never a silent
+  move).
+
+- [ ] **Sub-projects as self-contained leaf projects** (L, ⭐⭐⭐) —
+  surfaced 2026-12-15. A sub-project holds everything that concerns it
+  and only it (its own status, journal, decisions...), which lightens the
+  parent: the parent keeps what is shared and a one-line pointer per
+  sub-project. A session opened in a sub-project works fully and inherits
+  from the parent (conventions, glossary, brand, architecture); a session
+  opened in the parent spots from the context (files touched, what the
+  user says) which sub-project the work is in, and writes there. Revises
+  the "never the full nine files" rule of `references/subprojects.md`.
+  To settle: which files a leaf gets, what is inherited and how (read the
+  parent's files, never copy them), how the parent's view is rebuilt
+  (portfolio, `SUBPROJECTS.md`), the move of existing sub-projects, and
+  the token cost of reading two levels at session start.
+
+- [ ] **Claude Code's memory and BRACE: to discuss** (?, ⭐⭐) — surfaced
+  2026-12-15. Claude Code's auto memory is per project, machine-local and
+  Claude-only; it overlaps BRACE for project facts and complements it for
+  the user's own preferences. Kept on for now. To weigh: switching it off,
+  moving the preferences to the global `CLAUDE.md`, or a BRACE-owned
+  user-preferences file in `~/.brace/` that Antigravity would read too.
+
+- [ ] **Lighter files read at every session** (M, ⭐⭐⭐) — surfaced
+  2026-12-15, widens "Tidy a bloated `AGENTS.md`" and "Lighten the files
+  before `brace:design`". Every file loaded when a session opens costs
+  tokens in every session (`AGENTS.md`/`CLAUDE.md`, the skill, the hook
+  messages, the `STATUS.md` frontmatter). (1) A review BRACE can run on
+  them: remove what no longer serves, shorten sentences, make the whole
+  concise, moving rather than deleting what belongs elsewhere. (2) A rule
+  checked before every write: only what is needed, said concisely. Ties
+  in with the "Optimize tokens" principle and the 1.2 token readings.
 
 - [ ] **Help the user get the most out of their AI** (L, ⭐⭐⭐) — surfaced
   2026-11-07 at meeting 3 of the BRACE rebrand. People know their AI can

@@ -41,6 +41,12 @@ fact is involved, the creative director's review) before the client sees
 it, down to the smallest detail: a client never spots a flaw the agency
 could have seen. Never write a document yourself from scratch.
 
+**One creative-director review per live meeting.** Each round reloads
+the whole work and the client waits. In a meeting, the creative director
+reviews once; what that review leaves is fixed without a second round
+when it is a detail, otherwise it goes to the backstage after the meeting
+and the client gets it at a distance (the round of adjustments).
+
 **A quick sketch in a meeting**, only when the full checks would take
 longer than the meeting can wait: shown as a mockup, in situation, said
 to be a sketch, with what the final version will be and what is still to

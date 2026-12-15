@@ -35,6 +35,13 @@ the bump, a release never breaks an existing project. The version lives in
   neutral placeholder where they are absent.
 
 ### Changed
+- Fewer tokens in a brand mission: an agent that saved its report
+  returns only the path and a five-line summary; one creative-director
+  review per live meeting; on resume, the agency reads only what the
+  meeting needs.
+- `render.py sources` also keeps the agency's working files out of git
+  (the creative director's screenshots, the designer's files), from the
+  first draft.
 - The mission follows a real agency's order: the platform is written and
   validated at the end of the strategy meeting; the strategy shows
   territories (the tagline moves to the creative routes); names are
