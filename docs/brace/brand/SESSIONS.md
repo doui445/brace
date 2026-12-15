@@ -521,3 +521,59 @@ Une entrée par séance avec l'agence : ce qui est décidé, ce qui attend, ce q
 ### Suite
 
 - La revue de ta marque, dans six mois.
+
+## 2026-12-15 — Prise de contact et proposition
+
+- mission: rebrand
+- language: fr
+- brand: BRACE
+- plan: contact, framing, creation, refinement, delivery
+- held: 2026-12-15 22:44
+- phase: contact
+
+### Décidé
+
+- Rebranding de l'apparence de BRACE, le fond (plateforme, guide
+  éditorial) gardé tel quel. Pourquoi maintenant : l'apparence de
+  novembre fait « IA par défaut » (le papier crème chaud), la marque doit
+  être irréprochable avant d'être proposée à des clients, et elle
+  habillera le style maison de l'agence et le portfolio.
+- La marque d'avant est archivée dans `archive/2026-12-15/`, le logo de
+  novembre dans `archive/2026-11-27/`.
+- Outils : tout en code, impeccable en relecture de finition, Canva pour
+  les planches d'ambiance.
+- La proposition est acceptée :
+  [proposition](documents/01-contact/2026-12-15-proposal.html).
+
+### En attente
+
+- Rien.
+
+### Suite
+
+- L'atelier de cadrage visuel.
+
+## 2026-12-15 — Atelier de cadrage visuel
+
+- held: 2026-12-15 23:00
+- phase: framing
+
+### Décidé
+
+- Le brief est validé : [le brief](documents/02-framing/2026-12-15-brief.html).
+  Page blanche, rien de l'apparence de novembre n'est gardé.
+- Repères : Apple, Things, Linear, impeccable.style. Critères : confiance
+  au premier coup d'œil, jamais pris pour le rendu par défaut d'une IA,
+  impeccable ne relève plus rien.
+- Le test à la remise : les personas (hypothèse).
+- [Le compte rendu](documents/02-framing/2026-12-15-minutes-2.html).
+
+### En attente
+
+- Les pistes créatives, préparées par l'équipe.
+
+### Suite
+
+- Les pistes créatives, mercredi 16 décembre à 18 h.
+
+- meeting: 2026-12-16 18:00
