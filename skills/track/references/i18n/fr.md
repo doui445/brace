@@ -262,6 +262,9 @@ La notification macOS envoyée quand une présentation de marque est prête.
 - brand.phase.delivery: Livraison
 - brand.doc.by: {name}, {role}
 - brand.deck.explore_placeholder: Image d'exploration, non publiée
+- brand.deck.goals: objectifs
+- brand.deck.brakes: freins
+- brand.deck.channels: où trouver cette personne
 - brand.cost.visual_unmeasured: La partie visuelle n'est pas encore mesurée : on te dira ce qu'elle a vraiment coûté une fois faite, et la prochaine version de cette proposition donnera une fourchette.
 - brand.notify.title: BRACE
 - brand.notify.ready: Le travail de l'agence est prêt.

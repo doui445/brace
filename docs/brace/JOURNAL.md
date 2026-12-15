@@ -1576,3 +1576,8 @@ slide no longer sets its explanation in the second font, two logos side
 by side, mood reference cards filled, images in documents, the folder
 number tied to the phase. Checked on screenshots of a test deck and
 document. Also the light-retouch rule in `references/adjustments.md`.
+
+Three slide types added from the handover's lessons: `persona`,
+`timeline` and `before-after`, checked on screenshots in French.
+The three 1.1 minutes retitled by their subject, re-rendered with the
+client space.

@@ -301,6 +301,10 @@ FIELDS = {
     "logo": {"note", "meta", "title", "svg", "why", "foot"},
     "favicon": {"note", "meta", "title", "svg", "why", "foot"},
     "mood": {"note", "meta", "title", "intro", "foot"},
+    # A persona, a step-by-step plan, and two images before and after.
+    "persona": {"note", "meta", "title", "situation", "goal", "brake", "channel", "quote", "foot"},
+    "timeline": {"note", "meta", "title", "intro", "step", "foot"},
+    "before-after": {"note", "meta", "title", "intro", "before", "after", "foot"},
 }
 BLOCKS = {
     "laptop hero": {"bar", "brand", "title", "text", "cta", "caption"},
@@ -575,6 +579,42 @@ def _slide(s, n, total, footer, t=None, base=None, out=None):
         out += ('  <div class="head">\n'
                 f'    <h2>{_lines(s.get("title"))}</h2>\n    <p>{i("intro")}</p>\n  </div>\n'
                 f'  <div class="grid">\n{tiles}  </div>\n')
+    elif s.kind == "persona":
+        t = t or {}
+        lists = "".join(
+            f'      <div><h3>{esc(_cap(t.get(key, "")))}</h3><ul>'
+            + "".join(f"<li>{inline(x, 'b')}</li>" for x in s.all(field)) + "</ul></div>\n"
+            for key, field in (("brand.deck.goals", "goal"), ("brand.deck.brakes", "brake")) if s.all(field))
+        channel = (f'      <div class="channel"><h3>{esc(_cap(t.get("brand.deck.channels", "")))}</h3>'
+                   f'<p>{i("channel")}</p></div>\n' if s.get("channel") else "")
+        out += ('  <div class="portrait">\n    <div>\n'
+                f'      <h2>{_lines(s.get("title"))}</h2>\n      <p class="situation">{i("situation")}</p>\n'
+                + (f'      <blockquote>{i("quote")}</blockquote>\n' if s.get("quote") else "")
+                + f'    </div>\n    <div class="traits">\n{lists}{channel}    </div>\n  </div>\n')
+    elif s.kind == "timeline":
+        steps = ""
+        for value in s.all("step"):
+            when, what, who = ([c.strip() for c in value.split(" | ")] + ["", ""])[:3]
+            steps += (f'    <li class="step"><span class="when">{inline(when, "b")}</span>'
+                      f'<b>{inline(what, "b")}</b>' + (f'<span class="who">{inline(who, "b")}</span>' if who else "")
+                      + "</li>\n")
+        out += ('  <div class="head">\n'
+                f'    <h2>{_lines(s.get("title"))}</h2>\n    <p>{i("intro")}</p>\n  </div>\n'
+                f'  <ol class="steps">\n{steps}  </ol>\n')
+    elif s.kind == "before-after":
+        if not (s.get("before") and s.get("after")):
+            raise RenderError("a before-after slide needs before: and after: (an image, pipe, a caption)")
+        t = t or {}
+        figs = ""
+        for key, cls in (("before", "before"), ("after", "after")):
+            src, cap = _pair(s.get(key))
+            label = esc(_cap(t.get(f"brand.lex.{key}", "")))
+            figs += (f'    <figure class="{cls}"><div class="label">{label}</div>'
+                     f'<img src="{esc(_image_src(src, base, out_path))}" alt="{esc(cap or label)}">'
+                     + (f"<figcaption>{inline(cap, 'b')}</figcaption>" if cap else "") + "</figure>\n")
+        out += ('  <div class="head">\n'
+                f'    <h2>{_lines(s.get("title"))}</h2>\n    <p>{i("intro")}</p>\n  </div>\n'
+                f'  <div class="pair">\n{figs}  </div>\n')
     elif s.kind == "reco":
         items = "".join(f"      <li>{inline(x, 'b')}</li>\n" for x in s.all("item"))
         a, b = _pair(s.get("next"))

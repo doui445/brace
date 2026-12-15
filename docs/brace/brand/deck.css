@@ -187,6 +187,8 @@ table.cmp { width: 100%; border-collapse: collapse; margin-top: 0; font-size: 1.
 .specimen .fonts { display: flex; gap: 3vw; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
 .reveal { flex: 1; display: grid; place-items: center; text-align: center; gap: 3vh; align-content: center; }
 .reveal .mark svg { width: min(46vw, 640px); height: auto; max-height: 40vh; }
+.reveal .mark.two { display: grid; grid-template-columns: 1fr 1fr; gap: 6vw; align-items: center; }
+.reveal .mark.two svg { width: min(34vw, 520px); }
 .reveal h2 { font-size: clamp(28px, 2.8vw, 44px); }
 .reveal p { max-width: 56ch; color: var(--ink-2); line-height: 1.55; }
 .tabs-preview { flex: 1; display: grid; gap: 3vh; align-content: center; }
@@ -199,10 +201,13 @@ table.cmp { width: 100%; border-collapse: collapse; margin-top: 0; font-size: 1.
 .fav.s32 { width: 32px; height: 32px; }
 .fav.s48 { width: 48px; height: 48px; }
 .mood .grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.4vw; margin-top: 5vh; align-content: center; }
+.mood .ref { min-height: 44vh; }
+.mood .ref .mark { flex: 1; min-height: 110px; font-size: clamp(30px, 3.4vw, 60px); }
+.mood .ref .take { margin-top: 16px; }
 .explore { position: relative; min-height: 44vh; background: var(--paper-2); border: 1px dashed var(--line); display: grid; place-items: center; overflow: hidden; }
 .explore .ph { color: var(--ink-3); font-size: 13px; padding: 0 20px; text-align: center; }
 .explore img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; color: transparent; font-size: 0; background: var(--paper-2); }
-.explore img[src$=".svg"], .explore img[src$=".png"] { object-fit: contain; padding: 4%; }
+.explore img[src$=".svg"], .explore img[src$=".png"] { object-fit: contain; padding: 4% 4% 52px; }
 .explore figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 10px 14px; font-size: clamp(13px, .9vw, 18px); background: rgba(255,255,255,.85); }
 
 @media print {
@@ -212,3 +217,30 @@ table.cmp { width: 100%; border-collapse: collapse; margin-top: 0; font-size: 1.
   .notes, .note { display: none; }
   .slide { width: 1440px; height: 900px; page-break-after: always; break-after: page; border: 0; }
 }
+
+/* Persona: the person on the left, what drives and stops them on the right. */
+.portrait { flex: 1; display: grid; grid-template-columns: 1.1fr 1fr; gap: 6vw; align-items: center; }
+.portrait h2 { font-size: clamp(40px, 4.6vw, 80px); line-height: 1.05; }
+.portrait .situation { margin-top: 2vh; font-size: clamp(16px, 1.3vw, 24px); line-height: 1.5; color: var(--ink-2); max-width: 36ch; }
+.portrait blockquote { margin-top: 5vh; padding-left: 1.4vw; border-left: 3px solid var(--accent); font-family: var(--serif); font-size: clamp(20px, 1.9vw, 34px); line-height: 1.35; }
+.traits { display: grid; gap: 4vh; }
+.traits h3 { font-family: var(--sans); font-size: clamp(13px, .9vw, 18px); font-weight: 600; color: var(--accent); }
+.traits ul { margin-top: 1.2vh; padding-left: 1.1em; display: grid; gap: .8vh; font-size: clamp(15px, 1.15vw, 22px); line-height: 1.45; }
+.traits p { margin-top: 1.2vh; font-size: clamp(15px, 1.15vw, 22px); }
+
+/* Timeline: steps in order, left to right. */
+.steps { flex: 1; list-style: none; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 2vw; align-content: center; counter-reset: step; }
+.step { position: relative; padding-top: 4vh; border-top: 2px solid var(--line); display: flex; flex-direction: column; gap: 1.2vh; }
+.step::before { counter-increment: step; content: counter(step); position: absolute; top: -1.4vh; left: 0; width: 2.6vh; height: 2.6vh; border-radius: 50%; background: var(--accent); color: var(--paper); font-size: 1.4vh; display: grid; place-items: center; }
+.step .when { font-size: clamp(13px, .9vw, 18px); font-weight: 600; color: var(--accent); }
+.step b { font-family: var(--serif); font-weight: 400; font-size: clamp(18px, 1.6vw, 30px); line-height: 1.25; }
+.step .who { font-size: clamp(13px, .95vw, 18px); color: var(--ink-3); }
+
+/* Before and after: two images, same size, shown whole. */
+.pair { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 3vw; margin-top: 4vh; align-items: stretch; }
+.pair figure { display: flex; flex-direction: column; gap: 1.2vh; min-height: 0; }
+.pair .label { font-size: clamp(13px, .9vw, 18px); font-weight: 600; color: var(--ink-3); }
+.pair .after .label { color: var(--accent); }
+.pair img { flex: 1; min-height: 0; width: 100%; max-height: 56vh; object-fit: contain; background: var(--paper-2); border: 1px solid var(--line); }
+.pair .after img { border-color: var(--accent); }
+.pair figcaption { font-size: clamp(13px, .95vw, 18px); color: var(--ink-2); }

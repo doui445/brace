@@ -217,6 +217,37 @@ class CreativeSlideTests(unittest.TestCase):
         self.assertIn("<rect", out)
         self.assertIn('class="mark two"', out)
 
+    def test_persona_slide(self):
+        out = render.render_deck("---\ntitle: T\nlang: en\n---\n::: persona\ntitle: Sam, 34\n"
+                                 "situation: Runs three side projects\ngoal: Pick up where she left\n"
+                                 "goal: Ship on Friday\nbrake: Notes everywhere\nchannel: GitHub, Reddit\n"
+                                 "quote: I lose the thread every Monday.\n")
+        self.assertIn('class="slide persona"', out)
+        for text in ("Sam, 34", "Runs three side projects", "Ship on Friday", "Notes everywhere",
+                     "GitHub, Reddit", "I lose the thread every Monday.",
+                     render._cap(render.catalogue("en")["brand.deck.goals"]),
+                     render._cap(render.catalogue("en")["brand.deck.brakes"])):
+            self.assertIn(text, out)
+
+    def test_timeline_slide(self):
+        out = render.render_deck("---\ntitle: T\n---\n::: timeline\ntitle: The switch\n"
+                                 "step: Week 1 | New logo on GitHub | You\nstep: Week 2 | README | The agency\n")
+        self.assertEqual(out.count('<li class="step">'), 2)
+        self.assertIn("New logo on GitHub", out)
+        self.assertIn("The agency", out)
+
+    def test_before_after_slide_shows_both_images_whole(self):
+        out = render.render_deck("---\ntitle: T\nlang: en\n---\n::: before-after\ntitle: The page\n"
+                                 "before: old.png | The old page\nafter: new.png | The new page\n")
+        self.assertIn('class="slide before-after"', out)
+        self.assertIn('src="old.png"', out)
+        self.assertIn('src="new.png"', out)
+        self.assertIn(render._cap(render.catalogue("en")["brand.lex.before"]), out)
+
+    def test_before_after_needs_both(self):
+        with self.assertRaises(render.RenderError):
+            render.render_deck("---\ntitle: T\n---\n::: before-after\ntitle: P\nbefore: a.png\n")
+
     def test_palette_bad_colour_is_an_error(self):
         with self.assertRaises(render.RenderError):
             render.render_deck("---\ntitle: T\n---\n::: palette\ntitle: P\nswatch: teal | x | main\n")

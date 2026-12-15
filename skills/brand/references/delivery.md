@@ -19,11 +19,12 @@ client: everything was validated at the refinement.
    `favicon`, `palette`, `type` (`references/presentation.md`, a deck
    shows).
 2. **In place**: the brand where it lives, in its real colours, type and
-   logo: the project's front page before and after (`compare`), then a
+   logo: the project's front page before and after (`before-after` with
+   two screenshots, `compare` for words), then a
    `context` slide for each place that matters to this project (its page,
    its profile and avatar, a post, a tab), so the client pictures it.
 3. **The transition** (a rebrand): what changes, in what order, who does
-   what (the `transition` document is in the client space for the
+   what, as a `timeline` slide (the `transition` document is in the client space for the
    detail).
 4. **The announcement** (a rebrand): the text, ready to publish when the
    client wants.

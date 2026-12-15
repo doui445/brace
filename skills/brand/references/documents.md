@@ -174,7 +174,8 @@ the refinement and handover decks, the guidelines, the brand board.
   indirect and aspirational competitors; their look described with a
   link, never copied.
 - **Personas**: three at most; a name, a situation, goals, brakes,
-  channels, a quote, the experience in their own words.
+  channels, a quote, the experience in their own words. Presented as one
+  `persona` slide each.
 - **Audit** (a rebrand): a summary, the inventory (the current look
   included), where the brand stands, findings, recommendations.
 - **Territories and recommendation** (`routes`): the stance of each, for

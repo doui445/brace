@@ -15,6 +15,8 @@ the bump, a release never breaks an existing project. The version lives in
 ## [Unreleased]
 
 ### Added
+- Three slide types: `persona` (one per slide), `timeline` (steps in
+  order, who does what) and `before-after` (two images, shown whole).
 - `brace:brand` makes the brand's look too (logo, colours, type,
   applications), inside the same mission: strategy, the name when one is
   needed, creative routes (words and look together), a short refinement

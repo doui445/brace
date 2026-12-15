@@ -34,10 +34,11 @@ abandoned. Effort S/M/L, value ⭐–⭐⭐⭐.
   agents return a path and a summary, one review per live meeting, a
   lean resume; the lighter `track` goes to "Lighter files read at every
   session". (3) **Slide types**:
-  persona portraits, a timeline, a first-class before/after of images.
+  persona portraits, a timeline, a first-class before/after of images. Done
+  2026-12-15: `persona`, `timeline`, `before-after`.
   (4) The portfolio question at the first contact was confusing, and the
   portfolio does not wear the brand. (5) The 1.1 minutes are titled
-  "Compte rendu du rendez-vous N": retitle them. (6) The trial's voice
+  "Compte rendu du rendez-vous N": retitle them. Done 2026-12-15. (6) The trial's voice
   edits to `README.md` and `.claude-plugin/marketplace.json` wait for the
   1.2.0 release, with the logo.
 
