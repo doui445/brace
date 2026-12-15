@@ -13,7 +13,7 @@ phase_model: "superpowers"
 language: en
 nested_model: "non"
 brand_profile: product
-brand_stage: backstage
+brand_stage: presentation
 brand_reviewed: 2026-11-27
 ---
 

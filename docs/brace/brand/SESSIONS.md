@@ -577,3 +577,20 @@ Une entrée par séance avec l'agence : ce qui est décidé, ce qui attend, ce q
 - Les pistes créatives, mercredi 16 décembre à 18 h.
 
 - meeting: 2026-12-16 18:00
+
+## 2026-12-15 — Les pistes créatives, préparées
+
+### Décidé
+
+- Rien : le travail de l'équipe, à présenter.
+
+### En attente
+
+- [Les pistes créatives](presentations/05-creation/2026-12-16-creation.html) :
+  Serein, Franc, Nu ; notre recommandation, Serein.
+
+### Suite
+
+- Les pistes créatives, mercredi 16 décembre à 18 h.
+
+- meeting: 2026-12-16 18:00
